@@ -1,3 +1,15 @@
+<h1>Hi, I'm Abdullah! <br/><a href="https://github.com/gitkhanab/gitkhanab">Network Engineer</a>, <a href="https://www.linkedin.com/in/abdullah-khan-4b65a13a4/">Aspiring Cybersecurity Professional</a></h1>
+
+<h2>👨‍💻 Network Engineering Projects:</h2>
+
+- <b>Small Business/Office</b>
+
+- <b>Enterprise Networks</b>
+
+- <b>Troubleshooting</b>
+
+
+
 ## Hi there 👋
 
 <!--
