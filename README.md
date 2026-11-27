@@ -8,6 +8,21 @@
 
 - <b>Troubleshooting</b>
 
+<h2>👨‍💻 Cybersecurity Projects:</h2>
+
+- <b>Homelab</b>
+
+- <b>Risk Assessment</b>
+
+- <b>SOC Analysis</b>
+
+<h2>👨‍💻 AI Projects:</h2>
+
+- <b></b>
+
+- <b></b>
+
+- <b></b>
 
 
 ## Hi there 👋
